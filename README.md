@@ -43,10 +43,6 @@ The Car Dashboard project aims to create a user-friendly dashboard interface for
 - **Warning Lights**: Alerts for various vehicle conditions (e.g., low fuel, check engine).
 - **Customizable**: The UI is designed to be easily customizable to fit different vehicle types and styles.
 
-## Screenshots
-
-![Car Dashboard Screenshot](https://github.com/WarmStack/Qt-HMI-Display-UI/blob/main/screenshots/Car%202023-08-12%20141221.png)
-
 ## Prerequisites
 
 Before you begin, ensure you have met the following requirements:
@@ -57,8 +53,3 @@ Before you begin, ensure you have met the following requirements:
 ## Getting Started
 
 To get a local copy up and running, follow these simple steps:
-
-1. Clone the repository:
-
-```bash
-git clone git@github.com:cppqtdev/Car-Dashboard-2.git
